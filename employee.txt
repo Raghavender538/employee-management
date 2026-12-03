@@ -1,4 +1,4 @@
 Employee ID: 101
 Name: Raghavender
 Department: IT
-Salary: 35000
+Salary: 40000
